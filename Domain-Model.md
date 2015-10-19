@@ -1,0 +1,1 @@
+![Domain Model](https://github.com/teamEScrumtious/materials/blob/master/DomainModel.pdf)
