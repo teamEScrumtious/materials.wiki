@@ -1,11 +1,5 @@
 Working model, NOT COMPLETE
 
-LIA GELDER
-CS262 SOFTWARE ENGINEERING
-TEAM E - SCRUM-TIOUS
-DATABASE MODEL
-10/23/15
-
 Recipe(ID, name)
 
 Ingredient(ID, name)
