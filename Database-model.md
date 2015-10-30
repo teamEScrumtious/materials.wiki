@@ -9,7 +9,7 @@ RI (ID, recipeID, ingredientID, unit, quantity)
   
 
 ### How about this?  
-
+_Do we want a separate item for the shopping list, or just pull data from the RIs for each day?_
 Recipe(ID, name, prepInstructions, bookmarked)  
 
 Note(RecipeID, content)  
