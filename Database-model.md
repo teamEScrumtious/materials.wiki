@@ -1,4 +1,4 @@
-Working model, NOT COMPLETE
+### Working model, NOT COMPLETE
 
 Recipe(ID, name, prepInstructions, notes, bookmarked)
 
@@ -8,7 +8,7 @@ RI (ID, recipeID, ingredientID, unit, quantity)
 
   
 
-How about this?  
+### How about this?  
 
 Recipe(ID, name, prepInstructions, bookmarked)  
 
