@@ -6,19 +6,18 @@ Ingredient(ID, name)
 
 RI (ID, recipeID, ingredientID, unit, quantity)
 
+  
 
+How about this?  
 
-How about this?
+Recipe(ID, name, prepInstructions, bookmarked)  
 
-Recipe(ID, name, prepInstructions, bookmarked)
+Note(RecipeID, content)  
 
-Note(RecipeID, content)
+Ingredient(ID, name)  
 
-Ingredient(ID, name)
+RI (ID, recipeID, ingredientID, unit, quantity)  
 
-RI (ID, recipeID, ingredientID, unit, quantity)
-
-Day(ID, weekDay, date)
+Day(ID, weekDay, date)  
 
 Meal(DayID, RecipeID)
-
