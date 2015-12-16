@@ -1,1 +1,1 @@
-Click here to view our [online help](https://github.com/teamEScrumtious/materials/blob/master/OnlineHelp.pdf) which is implemented directly within the app itself.
+Click here to view our [online help](https://github.com/teamEScrumtious/materials/blob/master/OnlineHelp/OnlineHelp.pdf) which is implemented directly within the app itself.
