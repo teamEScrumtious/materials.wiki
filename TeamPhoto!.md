@@ -1,0 +1,1 @@
+![Scrum-tious](https://github.com/teamEScrumtious/materials/blob/master/teamPhoto.jpg?raw=true)
