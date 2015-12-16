@@ -1,6 +1,6 @@
 ![database schema](https://github.com/teamEScrumtious/materials/blob/master/Database_Schema_(1).png?raw=true)
 
-
+-------------------------------------------------------------------------
 
 Recipe(ID, name, prepInstructions, bookmarked, servings)  
 Ingredient(ID, name, type)  
