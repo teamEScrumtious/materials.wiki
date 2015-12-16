@@ -1,1 +1,1 @@
-click to view the [Domain Model](https://github.com/teamEScrumtious/materials/blob/master/DomainModel%20(1).pdf)
+![Domain Model](https://cloud.githubusercontent.com/assets/7230906/11802435/a7ccaa0c-a2be-11e5-9695-1554af8d0ac1.png)
